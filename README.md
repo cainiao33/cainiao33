@@ -15,6 +15,10 @@
 
 Every competition gets a code-level retrospective, open sourced — the methodology is worth as much as the result.
 
+## 🛠 Open Source
+
+**Ultralytics (YOLO)** — [70+ merged PRs](https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3Acainiao33) to the YOLO26 / YOLO11 / YOLOv8 codebase since Sep 2026: silent-failure & cache-consistency fixes, export/deployment hardening (INT8 · OpenVINO · Paddle), training & metric speedups — each PR with a minimal repro + red-green test.
+
 ## Other Experience
 
 Outstanding undergraduate thesis award for an agent project.
@@ -32,6 +36,7 @@ Outstanding undergraduate thesis award for an agent project.
 - **4D 毫米波雷达 3D 检测** — [AIC-4D-Radar-Detection](https://github.com/cainiao33/AIC-4D-Radar-Detection)：基于 SFA3D（网络沿用原版），原创 8D→4D SNR 映射 + 跨类别 NMS，110 FPS，INT8 量化后 12.3 MB。AIC 2025 全球校园算法精英大赛**全国二等奖** · 75 mAP@0.5。
 - **Kaggle 银牌** — [科学图像伪造检测](https://github.com/cainiao33/Recod.AI-LUC-Scientific-Image-Forgery-Detection-Silver-Medal-Solution)（1,564 队，前 5%）：冻结 DINOv2 + 轻量 CNN 解码器做 copy-move 伪造分割，保守双门控压误检，附诚实复盘（做对/做错 + 金牌方案范式分析）。
 - **四足机器人强化学习** — [Go2_RL](https://github.com/cainiao33/Go2_RL)：Unitree Go2 自主导航 + 运动控制（PPO + 奖励工程深度对齐评分公式 + 课程学习）。腾讯开悟全球公开赛**区域二等奖** · **全国三等奖**。
+- **Ultralytics（YOLO）开源** — [已合并 70+ PR](https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3Acainiao33)（2026.09 起）：方向为静默失败与缓存一致性修复、导出/部署加固（INT8 · OpenVINO · Paddle）、训练与指标提速；每个 PR 带最小复现 + 红绿测试。
 
 currently：检测 / 融合算法的边缘部署。
 
